@@ -71,7 +71,10 @@
   },
   "verification": {
     "commands": [
-      "pnpm typecheck"
+      "pnpm typecheck",
+      "pnpm run build:mini-program",
+      "pnpm run test:mini-program",
+      "pnpm run check:flutter"
     ]
   }
 }

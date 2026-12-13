@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.component.spec",
+  "component": {
+    "name": "@sdkwork/music-mp-library",
+    "displayName": "@sdkwork/music-mp-library",
+    "version": "0.1.0",
+    "type": "node-package",
+    "root": "sdkwork-music/apps/sdkwork-music-mini-program/packages/sdkwork-music-mp-library",
+    "domain": "music",
+    "declaredDomain": "music",
+    "capability": "library",
+    "status": "standardizing",
+    "surface": "app",
+    "languages": [
+      "typescript"
+    ],
+    "generated": false,
+    "private": true,
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "canonicalSpecs": [
+    {
+      "file": "COMPONENT_SPEC.md",
+      "purpose": "Local component specs directory and manifest rules.",
+      "path": "../../../../../../sdkwork-specs/COMPONENT_SPEC.md"
+    },
+    {
+      "file": "MINI_PROGRAM_APP_ARCHITECTURE_SPEC.md",
+      "purpose": "Client root architecture standard.",
+      "path": "../../../../../../sdkwork-specs/MINI_PROGRAM_APP_ARCHITECTURE_SPEC.md"
+    },
+    {
+      "file": "APP_MINI_PROGRAM_UI_SPEC.md",
+      "purpose": "Client package UI rules.",
+      "path": "../../../../../../sdkwork-specs/APP_MINI_PROGRAM_UI_SPEC.md"
+    },
+    {
+      "file": "APP_CLIENT_ARCHITECTURE_ALIGNMENT_SPEC.md",
+      "purpose": "Cross-client package taxonomy and dependency direction.",
+      "path": "../../../../../../sdkwork-specs/APP_CLIENT_ARCHITECTURE_ALIGNMENT_SPEC.md"
+    },
+    {
+      "file": "APP_SDK_INTEGRATION_SPEC.md",
+      "purpose": "Generated SDK integration and port injection rules.",
+      "path": "../../../../../../sdkwork-specs/APP_SDK_INTEGRATION_SPEC.md"
+    },
+    {
+      "file": "TEST_SPEC.md",
+      "purpose": "Verification rules.",
+      "path": "../../../../../../sdkwork-specs/TEST_SPEC.md"
+    }
+  ],
+  "contracts": {
+    "publicExports": [
+      "src/index.ts"
+    ],
+    "runtimeEntrypoints": [],
+    "sdkClients": [],
+    "events": [],
+    "configKeys": [],
+    "routeManifest": null,
+    "layerRole": "frontend-feature",
+    "providedPorts": [],
+    "requiredPorts": []
+  },
+  "integration": {
+    "authority": "Root SDKWork specs remain authoritative. Local specs may extend but must not contradict them.",
+    "dependencyPolicy": "Consumers integrate through public package exports only.",
+    "sdkPolicy": "Services use the injected MusicApiPort; no raw request APIs.",
+    "languagePolicy": "TypeScript strict baseline."
+  },
+  "verification": {
+    "commands": [
+      "pnpm --filter @sdkwork/music-mp-library typecheck"
+    ]
+  }
+}

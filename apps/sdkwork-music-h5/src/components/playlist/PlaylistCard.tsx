@@ -1,28 +1,23 @@
-import { MusicPlaylist } from '../../types/music';
+import { Link } from 'react-router-dom';
+import type { MusicPlaylist } from '../../types/music';
+import { mediaUrl } from '../../types/music';
 
-interface PlaylistCardProps {
-  playlist: MusicPlaylist;
-}
-
-export function PlaylistCard({ playlist }: PlaylistCardProps) {
+export function PlaylistCard({ playlist }: { playlist: MusicPlaylist }) {
+  const cover = mediaUrl(playlist.cover);
   return (
-    <div className="playlist-card">
-      <div className="playlist-cover">
-        <div className="playlist-cover-placeholder">
-          <span>♫</span>
-        </div>
-      </div>
-      <div className="playlist-info">
-        <h3 className="playlist-title">{playlist.title}</h3>
-        {playlist.description && (
-          <p className="playlist-description">{playlist.description}</p>
+    <Link to={`/playlists/${playlist.id}`} className="playlist-card">
+      <span className="playlist-cover">
+        {cover ? (
+          <img src={cover} alt="" />
+        ) : (
+          <span className="playlist-cover-placeholder" aria-hidden="true">♫</span>
         )}
-        {playlist.trackIds && (
-          <p className="playlist-track-count">
-            {playlist.trackIds.length} tracks
-          </p>
-        )}
-      </div>
-    </div>
+      </span>
+      <span className="playlist-info">
+        <span className="playlist-title">{playlist.title}</span>
+        {playlist.description ? <span className="playlist-description">{playlist.description}</span> : null}
+        <span className="playlist-track-count">{playlist.trackIds?.length ?? 0} tracks</span>
+      </span>
+    </Link>
   );
 }

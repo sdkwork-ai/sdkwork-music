@@ -1,0 +1,81 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/search/index",
+    "pages/create/index",
+    "pages/library/index",
+    "pages/profile/index"
+  ],
+  "subPackages": [
+    {
+      "pages": [
+        "pages/track/index"
+      ],
+      "root": "player"
+    },
+    {
+      "pages": [
+        "pages/playlist/index",
+        "pages/notifications/index"
+      ],
+      "root": "library"
+    },
+    {
+      "pages": [
+        "pages/chart/index",
+        "pages/artist/index"
+      ],
+      "root": "discover"
+    },
+    {
+      "pages": [
+        "pages/generation/index"
+      ],
+      "root": "create"
+    }
+  ],
+  "window": {
+    "navigationBarTitleText": "SDKWork Music",
+    "navigationBarBackgroundColor": "#111827",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "custom": false,
+    "color": "#6b7280",
+    "selectedColor": "#111827",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "Home",
+        "iconPath": "assets/tab/home.png",
+        "selectedIconPath": "assets/tab/home-filled.png"
+      },
+      {
+        "pagePath": "pages/search/index",
+        "text": "Search",
+        "iconPath": "assets/tab/search.png",
+        "selectedIconPath": "assets/tab/search-filled.png"
+      },
+      {
+        "pagePath": "pages/create/index",
+        "text": "Create",
+        "iconPath": "assets/tab/create.png",
+        "selectedIconPath": "assets/tab/create-filled.png"
+      },
+      {
+        "pagePath": "pages/library/index",
+        "text": "Library",
+        "iconPath": "assets/tab/library.png",
+        "selectedIconPath": "assets/tab/library-filled.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "Mine",
+        "iconPath": "assets/tab/profile.png",
+        "selectedIconPath": "assets/tab/profile-filled.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "projectname": "sdkwork-music-mini-program",
+  "appid": "wx0000000000000000",
+  "setting": {
+    "compileHotReLoad": false
+  }
+}

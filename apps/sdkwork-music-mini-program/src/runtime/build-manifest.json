@@ -1,0 +1,13 @@
+{
+  "appJson": {
+    "pages": 5,
+    "subPackages": 4
+  },
+  "appKey": "sdkwork-music-mini-program",
+  "bundle": "src/runtime/music-app.js",
+  "deploymentProfile": "standalone",
+  "environment": "development",
+  "platform": "MP_WEIXIN",
+  "profileId": "standalone.development",
+  "runtimeTarget": "mini-program"
+}

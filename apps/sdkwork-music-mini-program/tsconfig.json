@@ -1,0 +1,50 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": [
+      "ES2022"
+    ],
+    "types": [
+      "node"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2022",
+    "paths": {
+      "@sdkwork/music-mp-core": [
+        "./packages/sdkwork-music-mp-core/src/index.ts"
+      ],
+      "@sdkwork/music-mp-commons": [
+        "./packages/sdkwork-music-mp-commons/src/index.ts"
+      ],
+      "@sdkwork/music-mp-shell": [
+        "./packages/sdkwork-music-mp-shell/src/index.ts"
+      ],
+      "@sdkwork/music-mp-host": [
+        "./packages/sdkwork-music-mp-host/src/index.ts"
+      ],
+      "@sdkwork/music-mp-discovery": [
+        "./packages/sdkwork-music-mp-discovery/src/index.ts"
+      ],
+      "@sdkwork/music-mp-create": [
+        "./packages/sdkwork-music-mp-create/src/index.ts"
+      ],
+      "@sdkwork/music-mp-library": [
+        "./packages/sdkwork-music-mp-library/src/index.ts"
+      ],
+      "@sdkwork/music-mp-player": [
+        "./packages/sdkwork-music-mp-player/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "packages"
+  ],
+  "exclude": [
+    "dist",
+    "node_modules",
+    ".vite",
+    "tmp"
+  ]
+}

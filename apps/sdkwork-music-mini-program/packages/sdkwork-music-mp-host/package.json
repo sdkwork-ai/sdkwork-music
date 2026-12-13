@@ -1,0 +1,31 @@
+{
+  "name": "@sdkwork/music-mp-host",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Typed host adapters and the WeChat (wx.*) implementation — the only package touching platform globals, plus the wx.request MusicApiPort adapter. Package for the sdkwork-music-mini-program client root.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sdkwork/music-mp-core": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "catalog:"
+  },
+  "sdkwork": {
+    "architecture": "mini-program",
+    "surface": "app",
+    "domain": "music",
+    "capability": "host",
+    "packageType": "feature",
+    "status": "standardizing"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "navigationBarTitleText": "Now Playing",
+  "enablePullDownRefresh": true,
+  "usingComponents": {}
+}

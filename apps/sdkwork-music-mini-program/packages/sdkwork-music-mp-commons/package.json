@@ -1,0 +1,31 @@
+{
+  "name": "@sdkwork/music-mp-commons",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Shared text tokens, i18n fragments (en-US/zh-CN) and list section helpers. Package for the sdkwork-music-mini-program client root.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sdkwork/music-mp-core": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "catalog:"
+  },
+  "sdkwork": {
+    "architecture": "mini-program",
+    "surface": "app",
+    "domain": "music",
+    "capability": "commons",
+    "packageType": "runtime",
+    "status": "standardizing"
+  }
+}

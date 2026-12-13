@@ -2,17 +2,15 @@
   "schemaVersion": 3,
   "kind": "agent.app",
   "app": {
-    "key": "app-0u6297",
-    "name": "App 0u6297",
-    "displayName": "App 0u6297",
-    "officialWebsiteUrl": "https://sdkwork.com/apps/app-0u6297",
+    "key": "sdkwork-music-pc",
+    "name": "SDKWork Music PC",
+    "displayName": "SDKWork Music PC",
+    "officialWebsiteUrl": "https://sdkwork.com/apps/sdkwork-music-pc",
     "appType": "APP_HTML"
   },
   "backend": {
     "appId": "sdkwork-music",
     "apiAuthority": "sdkwork-music-backend-api",
-    "tenantId": "100001",
-    "organizationId": "0",
     "accessTokenPermissionScope": [
       "iam:self"
     ]

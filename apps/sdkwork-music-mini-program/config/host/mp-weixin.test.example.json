@@ -1,0 +1,6 @@
+{
+  "appid": "wx0000000000000000",
+  "environment": "test",
+  "description": "Placeholder WeChat app id for local DevTools preview. No secrets belong in this file.",
+  "uploadEnvironment": "test"
+}

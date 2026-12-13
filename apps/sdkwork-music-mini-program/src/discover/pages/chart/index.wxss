@@ -1,0 +1,2 @@
+/* GENERATED page styles for chart; shared classes live in app.wxss (full-bleed). */
+.shelf-scroll { white-space: nowrap; }

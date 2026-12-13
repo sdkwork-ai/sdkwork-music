@@ -1,18 +1,15 @@
-import { useEffect, useState } from 'react';
-import { MusicHomeShelf } from '../types/music';
+import { useCallback, useEffect, useState } from 'react';
+import type { MusicHomeShelf } from '../types/music';
 import { musicService } from '../services/musicService';
 import { ShelfList } from '../components/shelf/ShelfList';
+import { EmptyState, ErrorState, LoadingState } from '../components/common/PageState';
 
 export function HomePage() {
   const [shelves, setShelves] = useState<MusicHomeShelf[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
-    loadShelves();
-  }, []);
-
-  async function loadShelves() {
+  const loadShelves = useCallback(async () => {
     try {
       setLoading(true);
       setError(null);
@@ -23,25 +20,22 @@ export function HomePage() {
     } finally {
       setLoading(false);
     }
-  }
+  }, []);
 
-  if (loading) {
-    return <div className="loading">Loading...</div>;
-  }
+  useEffect(() => {
+    void loadShelves();
+  }, [loadShelves]);
 
-  if (error) {
-    return (
-      <div className="error">
-        <p>{error}</p>
-        <button onClick={loadShelves}>Retry</button>
-      </div>
-    );
-  }
+  if (loading) return <LoadingState label="Loading your shelves…" />;
+  if (error) return <ErrorState message={error} onRetry={() => void loadShelves()} />;
 
   return (
-    <div className="home-page">
-      <h1>Welcome to SDKWork Music</h1>
-      <ShelfList shelves={shelves} />
+    <div className="page home-page">
+      <header className="page-header">
+        <h1>Good evening</h1>
+        <p className="page-subtitle">Made for you, new releases, charts and AI creations.</p>
+      </header>
+      {shelves.length === 0 ? <EmptyState message="No recommendations available yet." /> : <ShelfList shelves={shelves} />}
     </div>
   );
 }

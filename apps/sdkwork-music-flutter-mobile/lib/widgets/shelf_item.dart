@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
+
 import '../models/music.dart';
-import 'track_card.dart';
 import 'playlist_card.dart';
+import 'track_card.dart';
 
 class ShelfItem extends StatelessWidget {
   final MusicHomeShelf shelf;
@@ -11,33 +12,39 @@ class ShelfItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Column(
+      key: ValueKey('shelf-${shelf.id}'),
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Padding(
-          padding: const EdgeInsets.all(16.0),
+          padding: const EdgeInsets.all(16),
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Text(
-                shelf.title,
-                style: Theme.of(context).textTheme.titleLarge,
+              Expanded(
+                child: Text(
+                  shelf.title,
+                  style: Theme.of(context).textTheme.titleLarge,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
               ),
-              Chip(
-                label: Text(shelf.shelfType),
-              ),
+              if (shelf.shelfType.isNotEmpty)
+                Chip(label: Text(shelf.shelfType)),
             ],
           ),
         ),
         SizedBox(
-          height: 200,
+          height: 210,
           child: ListView.builder(
             scrollDirection: Axis.horizontal,
             itemCount: shelf.items.length,
             itemBuilder: (context, index) {
               final item = shelf.items[index];
+              final card = _buildItemCard(item);
+              if (card == null) return const SizedBox.shrink();
               return Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 8.0),
-                child: _buildItemCard(item),
+                padding: const EdgeInsets.symmetric(horizontal: 8),
+                child: card,
               );
             },
           ),
@@ -46,12 +53,18 @@ class ShelfItem extends StatelessWidget {
     );
   }
 
-  Widget _buildItemCard(MusicRecommendationItem item) {
-    if (item.itemType == 'track' && item.track != null) {
-      return TrackCard(track: item.track!);
-    } else if (item.itemType == 'playlist' && item.playlist != null) {
-      return PlaylistCard(playlist: item.playlist!);
+  Widget? _buildItemCard(MusicRecommendationItem item) {
+    final track = item.track;
+    if (track != null) {
+      // track.audio?.bestUrl is retained on the model for future audio use;
+      // the simulated player does not stream it yet.
+      return TrackCard(key: ValueKey('shelf-track-${track.id}'), track: track);
     }
-    return const SizedBox.shrink();
+    final playlist = item.playlist;
+    if (playlist != null) {
+      return PlaylistCard(
+          key: ValueKey('shelf-playlist-${playlist.id}'), playlist: playlist);
+    }
+    return null;
   }
 }

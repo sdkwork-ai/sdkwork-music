@@ -1,14 +1,10 @@
-import { ReactNode } from 'react';
+import type { ReactNode } from 'react';
+import { PlayerProvider } from './PlayerProvider';
 
 interface AppProvidersProps {
   children: ReactNode;
 }
 
 export function AppProviders({ children }: AppProvidersProps) {
-  return (
-    <>
-      {/* Add providers here as needed */}
-      {children}
-    </>
-  );
+  return <PlayerProvider>{children}</PlayerProvider>;
 }

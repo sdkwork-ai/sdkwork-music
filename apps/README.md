@@ -17,6 +17,8 @@ Runnable application roots live under `apps/<application-root>/`.
 | sdkwork-music-flutter-mobile | flutter-mobile | yes | SDKWork Music Flutter Mobile Application | [README](sdkwork-music-flutter-mobile/README.md) |
 | sdkwork-music-h5 | h5 | yes | SDKWork Music H5 Application | [README](sdkwork-music-h5/README.md) |
 | sdkwork-music-pc | pc | yes | SDKWork Music PC Application | [README](sdkwork-music-pc/README.md) |
+| sdkwork-music-mini-program | mini-program | yes | SDKWork Music WeChat Mini Program Application | [README](sdkwork-music-mini-program/README.md) |
+| sdkwork-music-common | common | no | Shared playback/generation React packages for mobile surfaces | [README](sdkwork-music-common/README.md) |
 
 ## Allowed Content
 

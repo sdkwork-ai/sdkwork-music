@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+
 import '../models/music.dart';
 import '../services/music_service.dart';
+import '../widgets/common_widgets.dart';
 import '../widgets/shelf_list.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -22,18 +25,21 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<void> _loadShelves() async {
-    try {
+    if (mounted) {
       setState(() {
         _isLoading = true;
         _error = null;
       });
-
+    }
+    try {
       final shelves = await musicService.getHomeShelves();
+      if (!mounted) return;
       setState(() {
         _shelves = shelves;
         _isLoading = false;
       });
     } catch (e) {
+      if (!mounted) return;
       setState(() {
         _error = e.toString();
         _isLoading = false;
@@ -46,40 +52,33 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('SDKWork Music'),
+        actions: [
+          DemoBadge(demo: musicService.demoMode),
+          IconButton(
+            icon: const Icon(Icons.notifications_outlined),
+            tooltip: 'Notifications',
+            onPressed: () => context.push('/notifications'),
+          ),
+        ],
       ),
       body: _buildBody(),
     );
   }
 
   Widget _buildBody() {
-    if (_isLoading) {
-      return const Center(
-        child: CircularProgressIndicator(),
-      );
-    }
-
-    if (_error != null) {
-      return Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Text(_error!),
-            const SizedBox(height: 16),
-            ElevatedButton(
-              onPressed: _loadShelves,
-              child: const Text('Retry'),
-            ),
-          ],
+    if (_isLoading) return const LoadingView();
+    if (_error != null) return ErrorView(_error!, onRetry: _loadShelves);
+    if (_shelves.isEmpty) {
+      return RefreshIndicator(
+        onRefresh: _loadShelves,
+        child: ListView(
+          children: const [EmptyView('No recommendations available')],
         ),
       );
     }
-
-    if (_shelves.isEmpty) {
-      return const Center(
-        child: Text('No recommendations available'),
-      );
-    }
-
-    return ShelfList(shelves: _shelves);
+    return RefreshIndicator(
+      onRefresh: _loadShelves,
+      child: ShelfList(shelves: _shelves),
+    );
   }
 }

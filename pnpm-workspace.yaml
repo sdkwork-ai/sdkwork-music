@@ -5,6 +5,8 @@ packages:
   - "apps/sdkwork-music-pc/packages/*"
   - "apps/sdkwork-music-h5"
   - "apps/sdkwork-music-h5/packages/*"
+  - "apps/sdkwork-music-mini-program"
+  - "apps/sdkwork-music-mini-program/packages/*"
   - "apps/sdkwork-music-flutter-mobile"
   - "apps/sdkwork-music-flutter-mobile/packages/*"
   - "."

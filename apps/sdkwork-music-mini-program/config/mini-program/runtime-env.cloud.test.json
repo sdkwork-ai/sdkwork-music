@@ -1,0 +1,10 @@
+{
+  "SDKWORK_ACCESS_TOKEN": "",
+  "SDKWORK_API_BASE_URL": "https://api.sdkwork.com",
+  "SDKWORK_APP_API_BASE_URL": "https://api.sdkwork.com",
+  "SDKWORK_APP_ID": "sdkwork-music",
+  "SDKWORK_DEPLOYMENT_PROFILE": "cloud",
+  "SDKWORK_ENVIRONMENT": "test",
+  "SDKWORK_PROFILE_ID": "cloud.test",
+  "SDKWORK_RUNTIME_TARGET": "mini-program"
+}

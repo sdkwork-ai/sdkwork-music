@@ -1,0 +1,10 @@
+{
+  "SDKWORK_ACCESS_TOKEN": "",
+  "SDKWORK_API_BASE_URL": "http://127.0.0.1:18080",
+  "SDKWORK_APP_API_BASE_URL": "http://127.0.0.1:18080",
+  "SDKWORK_APP_ID": "sdkwork-music",
+  "SDKWORK_DEPLOYMENT_PROFILE": "standalone",
+  "SDKWORK_ENVIRONMENT": "staging",
+  "SDKWORK_PROFILE_ID": "standalone.staging",
+  "SDKWORK_RUNTIME_TARGET": "mini-program"
+}

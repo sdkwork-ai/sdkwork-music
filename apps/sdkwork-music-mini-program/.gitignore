@@ -1,0 +1,5 @@
+.cache/
+dist/
+*.local.*
+project.private.config.json
+node_modules/

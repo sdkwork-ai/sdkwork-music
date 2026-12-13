@@ -1,0 +1,49 @@
+{
+  "name": "sdkwork-music-mini-program",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "dev": "pnpm dev:standalone",
+    "dev:standalone": "node scripts/build-runtime.mjs --deployment-profile standalone --environment development",
+    "dev:cloud": "node scripts/build-runtime.mjs --deployment-profile cloud --environment development",
+    "dev:mini-program:standalone": "pnpm dev:standalone",
+    "dev:mini-program:cloud": "pnpm dev:cloud",
+    "stop": "node -e \"\"",
+    "build": "pnpm build:mini-program",
+    "build:mini-program": "node scripts/build-runtime.mjs",
+    "build:mini-program:staging": "node scripts/build-runtime.mjs --deployment-profile cloud --environment staging",
+    "build:mini-program:prod": "node scripts/build-runtime.mjs --deployment-profile cloud --environment production",
+    "build:dev": "node scripts/build-runtime.mjs",
+    "build:dev:cloud": "node scripts/build-runtime.mjs --deployment-profile cloud --environment development",
+    "preview:mini-program": "pnpm build:mini-program",
+    "test": "node --test tests/*.test.mjs",
+    "test:config": "node ../../../sdkwork-specs/tools/check-app-manifest-standard.mjs --root .",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "pnpm run typecheck && pnpm run test:config",
+    "verify": "pnpm run _sdkwork:check && pnpm run _sdkwork:test",
+    "_sdkwork:build": "node scripts/build-runtime.mjs",
+    "_sdkwork:test": "node --test tests/*.test.mjs",
+    "_sdkwork:check": "pnpm run typecheck",
+    "_sdkwork:verify": "pnpm run _sdkwork:check && pnpm run _sdkwork:test",
+    "_sdkwork:clean": "node -e \"const fs = require('node:fs'); fs.rmSync('dist', { recursive: true, force: true });\"",
+    "clean": "pnpm run _sdkwork:clean"
+  },
+  "dependencies": {
+    "@sdkwork/music-mp-core": "workspace:*",
+    "@sdkwork/music-mp-commons": "workspace:*",
+    "@sdkwork/music-mp-shell": "workspace:*",
+    "@sdkwork/music-mp-host": "workspace:*",
+    "@sdkwork/music-mp-discovery": "workspace:*",
+    "@sdkwork/music-mp-create": "workspace:*",
+    "@sdkwork/music-mp-library": "workspace:*",
+    "@sdkwork/music-mp-player": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "esbuild": "^0.28.1",
+    "miniprogram-api-typings": "^4.1.0",
+    "typescript": "catalog:"
+  }
+}

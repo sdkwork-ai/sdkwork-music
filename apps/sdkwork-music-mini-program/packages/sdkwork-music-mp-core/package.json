@@ -1,0 +1,29 @@
+{
+  "name": "@sdkwork/music-mp-core",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Runtime config types, MusicApiPort, demo port, session store, route registry. Package for the sdkwork-music-mini-program client root.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "catalog:"
+  },
+  "sdkwork": {
+    "architecture": "mini-program",
+    "surface": "app",
+    "domain": "music",
+    "capability": "core",
+    "packageType": "runtime",
+    "status": "standardizing"
+  }
+}

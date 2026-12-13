@@ -1,0 +1,1 @@
+export const musicSearchZhCn = { "music.search.title": "\u641c\u7d22", "music.tab.search": "\u641c\u7d22", "music.search.placeholder": "\u641c\u7d22\u6b4c\u66f2\u3001\u827a\u4eba\u3001\u6b4c\u5355" } as const;

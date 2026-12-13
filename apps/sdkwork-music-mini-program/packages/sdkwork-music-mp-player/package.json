@@ -1,0 +1,32 @@
+{
+  "name": "@sdkwork/music-mp-player",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Track detail, comments, playback payloads and queue helpers. Package for the sdkwork-music-mini-program client root.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sdkwork/music-mp-core": "workspace:*",
+    "@sdkwork/music-mp-commons": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "catalog:"
+  },
+  "sdkwork": {
+    "architecture": "mini-program",
+    "surface": "app",
+    "domain": "music",
+    "capability": "player",
+    "packageType": "feature",
+    "status": "standardizing"
+  }
+}

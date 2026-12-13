@@ -2,17 +2,15 @@
   "schemaVersion": 3,
   "kind": "agent.app",
   "app": {
-    "key": "app-g7r3fj",
-    "name": "App G7r3fj",
-    "displayName": "App G7r3fj",
-    "officialWebsiteUrl": "https://sdkwork.com/apps/app-g7r3fj",
-    "appType": "APP_HTML"
+    "key": "sdkwork-music-flutter-mobile",
+    "name": "SDKWork Music Flutter Mobile",
+    "displayName": "SDKWork Music Flutter Mobile",
+    "officialWebsiteUrl": "https://sdkwork.com/apps/sdkwork-music-flutter-mobile",
+    "appType": "APP_IOS"
   },
   "backend": {
     "appId": "sdkwork-music",
     "apiAuthority": "sdkwork-music-backend-api",
-    "tenantId": "100001",
-    "organizationId": "0",
     "accessTokenPermissionScope": [
       "iam:self"
     ]

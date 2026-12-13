@@ -4,7 +4,7 @@ publish_to: 'none'
 version: 0.1.0+1
 
 environment:
-  sdk: '>=3.2.0 <4.0.0'
+  sdk: '>=3.3.0 <4.0.0'
   flutter: '>=3.16.0'
 
 dependencies:
@@ -14,29 +14,12 @@ dependencies:
   go_router: ^14.2.0
   provider: ^6.1.1
   http: ^1.2.0
-  json_annotation: ^4.8.1
   flutter_secure_storage: ^9.0.0
-  sdkwork_music_app_sdk:
-    path: ../../sdks/sdkwork-music-app-sdk/sdkwork-music-app-sdk-typescript/generated/server-openapi
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^3.0.1
-  build_runner: ^2.4.7
-  json_serializable: ^6.7.1
-  test: ^1.24.9
 
 flutter:
   uses-material-design: true
-
-  # assets:
-  #   - images/a_dot_burr.jpeg
-  #   - images/a_dot_ham.jpeg
-
-  # fonts:
-  #   - family: Schyler
-  #     fonts:
-  #       - asset: fonts/Schyler-Regular.ttf
-  #       - asset: fonts/Schyler-Italic.ttf
-  #         style: italic

@@ -8,6 +8,7 @@ Specs: REQUIREMENTS_SPEC.md, DOCUMENTATION_SPEC.md
 
 ## Document Map
 
+- [PRD-suno-alignment.md](PRD-suno-alignment.md) — Suno (mobile + PC web) capability alignment across PC/H5/mini-program/Flutter clients and canonical route set.
 - Add `PRD-<topic>.md` shards in this directory when the PRD grows beyond one reviewable screen.
 
 ## 1. Background And Problem

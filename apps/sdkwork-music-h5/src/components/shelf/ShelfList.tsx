@@ -1,15 +1,10 @@
-import { MusicHomeShelf } from '../../types/music';
+import type { MusicHomeShelf } from '../../types/music';
 import { ShelfItem } from './ShelfItem';
 
-interface ShelfListProps {
-  shelves: MusicHomeShelf[];
-}
-
-export function ShelfList({ shelves }: ShelfListProps) {
+export function ShelfList({ shelves }: { shelves: MusicHomeShelf[] }) {
   if (shelves.length === 0) {
-    return <div className="empty-shelves">No recommendations available</div>;
+    return <div className="empty-state">No recommendations available yet. Try Search or Create a song.</div>;
   }
-
   return (
     <div className="shelf-list">
       {shelves.map((shelf) => (
