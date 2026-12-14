@@ -24,8 +24,8 @@
   },
   "dependencies": {
     "@sdkwork/iam-credential-entry": "workspace:*",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
+    "react": "catalog:",
+    "react-dom": "catalog:",
     "react-router-dom": "^6.30.4",
     "@sdkwork/music-app-sdk": "workspace:*",
     "@sdkwork/sdk-common": "workspace:*"
