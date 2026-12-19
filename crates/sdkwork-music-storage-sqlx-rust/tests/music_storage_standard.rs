@@ -644,7 +644,7 @@ impl DriveUploaderStore for InMemoryDriveUploaderStore {
         }))
     }
 
-    async fn find_active_space(
+    async fn find_space(
         &self,
         tenant_id: &str,
         space_id: &str,
@@ -667,6 +667,7 @@ impl DriveUploaderStore for InMemoryDriveUploaderStore {
                         owner_subject_type: owner_subject_type.clone(),
                         owner_subject_id: owner_subject_id.clone(),
                         space_type: space_type.clone(),
+                        lifecycle_status: "active".to_owned(),
                     }
                 },
             ))

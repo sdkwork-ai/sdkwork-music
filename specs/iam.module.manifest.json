@@ -8,282 +8,610 @@
       {
         "code": "music.albums",
         "description": "Permission music.albums",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_music"
       },
       {
         "code": "music.albums.management",
         "description": "Permission music.albums.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_albums"
       },
       {
         "code": "music.artists",
         "description": "Permission music.artists",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_music"
       },
       {
         "code": "music.artists.management",
         "description": "Permission music.artists.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_artists"
       },
       {
         "code": "music.audio.assets",
         "description": "Permission music.audio.assets",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_audio"
       },
       {
         "code": "music.audio.assets.management",
         "description": "Permission music.audio.assets.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_audio_assets"
       },
       {
         "code": "music.charts",
         "description": "Permission music.charts",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_music"
       },
       {
         "code": "music.charts.entries",
         "description": "Permission music.charts.entries",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_charts"
       },
       {
         "code": "music.charts.management",
         "description": "Permission music.charts.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_charts"
       },
       {
         "code": "music.comments.read",
         "description": "Permission music.comments.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_comments"
       },
       {
         "code": "music.comments.write",
         "description": "Permission music.comments.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_comments"
       },
       {
         "code": "music.contentReports",
         "description": "Permission music.contentReports",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_music"
       },
       {
         "code": "music.contentReports.create",
         "description": "Permission music.contentReports.create",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_content_reports"
       },
       {
         "code": "music.contentReports.management",
         "description": "Permission music.contentReports.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_content_reports"
       },
       {
         "code": "music.downloads.read",
         "description": "Permission music.downloads.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_downloads"
       },
       {
         "code": "music.generations",
         "description": "Permission music.generations",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_music"
       },
       {
         "code": "music.generations.attempts",
         "description": "Permission music.generations.attempts",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.create",
         "description": "Permission music.generations.create",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.creditLedger",
         "description": "Permission music.generations.creditLedger",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.events.management",
         "description": "Permission music.generations.events.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations_events"
       },
       {
         "code": "music.generations.management",
         "description": "Permission music.generations.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.notifications.read",
         "description": "Permission music.generations.notifications.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations_notifications"
       },
       {
         "code": "music.generations.notifications.write",
         "description": "Permission music.generations.notifications.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations_notifications"
       },
       {
         "code": "music.generations.promptTemplates",
         "description": "Permission music.generations.promptTemplates",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.promptTemplates.management",
         "description": "Permission music.generations.promptTemplates.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations_prompt_templates"
       },
       {
         "code": "music.generations.providerModels",
         "description": "Permission music.generations.providerModels",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.providerModels.management",
         "description": "Permission music.generations.providerModels.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations_provider_models"
       },
       {
         "code": "music.generations.providers",
         "description": "Permission music.generations.providers",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.providers.management",
         "description": "Permission music.generations.providers.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations_providers"
       },
       {
         "code": "music.generations.read",
         "description": "Permission music.generations.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.stylePresets",
         "description": "Permission music.generations.stylePresets",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.generations.stylePresets.management",
         "description": "Permission music.generations.stylePresets.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations_style_presets"
       },
       {
         "code": "music.generations.webhook",
         "description": "Permission music.generations.webhook",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_generations"
       },
       {
         "code": "music.history.read",
         "description": "Permission music.history.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_history"
       },
       {
         "code": "music.home.read",
         "description": "Permission music.home.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_home"
       },
       {
         "code": "music.library.read",
         "description": "Permission music.library.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_library"
       },
       {
         "code": "music.library.write",
         "description": "Permission music.library.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_library"
       },
       {
         "code": "music.moderation.signals",
         "description": "Permission music.moderation.signals",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_moderation"
       },
       {
         "code": "music.playback.read",
         "description": "Permission music.playback.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_playback"
       },
       {
         "code": "music.playback.write",
         "description": "Permission music.playback.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_playback"
       },
       {
         "code": "music.playlists",
         "description": "Permission music.playlists",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_music"
       },
       {
         "code": "music.playlists.follow",
         "description": "Permission music.playlists.follow",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_playlists"
       },
       {
         "code": "music.playlists.management",
         "description": "Permission music.playlists.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_playlists"
       },
       {
         "code": "music.playlists.write",
         "description": "Permission music.playlists.write",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_playlists"
       },
       {
         "code": "music.recommendation.feedback.management",
         "description": "Permission music.recommendation.feedback.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_recommendation_feedback"
       },
       {
         "code": "music.recommendation.shelves",
         "description": "Permission music.recommendation.shelves",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_recommendation"
       },
       {
         "code": "music.recommendation.shelves.management",
         "description": "Permission music.recommendation.shelves.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_recommendation_shelves"
       },
       {
         "code": "music.recommendationFeedback.create",
         "description": "Permission music.recommendationFeedback.create",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_recommendation_feedback"
       },
       {
         "code": "music.releases",
         "description": "Permission music.releases",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_music"
       },
       {
         "code": "music.releases.channels",
         "description": "Permission music.releases.channels",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_releases"
       },
       {
         "code": "music.rights.policies",
         "description": "Permission music.rights.policies",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_rights"
       },
       {
         "code": "music.rights.policies.management",
         "description": "Permission music.rights.policies.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_rights_policies"
       },
       {
         "code": "music.rights.policies.territories",
         "description": "Permission music.rights.policies.territories",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_rights_policies"
       },
       {
         "code": "music.search.read",
         "description": "Permission music.search.read",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_search"
       },
       {
         "code": "music.tracks",
         "description": "Permission music.tracks",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_music"
       },
       {
         "code": "music.tracks.management",
         "description": "Permission music.tracks.management",
-        "source": "openapi"
+        "source": "openapi",
+        "group": "music.music_tracks"
+      }
+    ],
+    "groups": [
+      {
+        "code": "music.music_albums",
+        "name": "Albums",
+        "description": "Permission bundle owned by music for albums",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_artists",
+        "name": "Artists",
+        "description": "Permission bundle owned by music for artists",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_audio",
+        "name": "Audio",
+        "description": "Permission bundle owned by music for audio",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_audio_assets",
+        "name": "Audio Assets",
+        "description": "Permission bundle owned by music for audio.assets",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_charts",
+        "name": "Charts",
+        "description": "Permission bundle owned by music for charts",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_comments",
+        "name": "Comments",
+        "description": "Permission bundle owned by music for comments",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_content_reports",
+        "name": "ContentReports",
+        "description": "Permission bundle owned by music for contentReports",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_downloads",
+        "name": "Downloads",
+        "description": "Permission bundle owned by music for downloads",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_generations",
+        "name": "Generations",
+        "description": "Permission bundle owned by music for generations",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_generations_events",
+        "name": "Generations Events",
+        "description": "Permission bundle owned by music for generations.events",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_generations_notifications",
+        "name": "Generations Notifications",
+        "description": "Permission bundle owned by music for generations.notifications",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_generations_prompt_templates",
+        "name": "Generations PromptTemplates",
+        "description": "Permission bundle owned by music for generations.promptTemplates",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_generations_provider_models",
+        "name": "Generations ProviderModels",
+        "description": "Permission bundle owned by music for generations.providerModels",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_generations_providers",
+        "name": "Generations Providers",
+        "description": "Permission bundle owned by music for generations.providers",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_generations_style_presets",
+        "name": "Generations StylePresets",
+        "description": "Permission bundle owned by music for generations.stylePresets",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_history",
+        "name": "History",
+        "description": "Permission bundle owned by music for history",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_home",
+        "name": "Home",
+        "description": "Permission bundle owned by music for home",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_library",
+        "name": "Library",
+        "description": "Permission bundle owned by music for library",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_moderation",
+        "name": "Moderation",
+        "description": "Permission bundle owned by music for moderation",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_music",
+        "name": "Music",
+        "description": "Permission bundle owned by music for music",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_playback",
+        "name": "Playback",
+        "description": "Permission bundle owned by music for playback",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_playlists",
+        "name": "Playlists",
+        "description": "Permission bundle owned by music for playlists",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_recommendation",
+        "name": "Recommendation",
+        "description": "Permission bundle owned by music for recommendation",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_recommendation_feedback",
+        "name": "Recommendation Feedback",
+        "description": "Permission bundle owned by music for recommendation.feedback",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_recommendation_shelves",
+        "name": "Recommendation Shelves",
+        "description": "Permission bundle owned by music for recommendation.shelves",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_releases",
+        "name": "Releases",
+        "description": "Permission bundle owned by music for releases",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_rights",
+        "name": "Rights",
+        "description": "Permission bundle owned by music for rights",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_rights_policies",
+        "name": "Rights Policies",
+        "description": "Permission bundle owned by music for rights.policies",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_search",
+        "name": "Search",
+        "description": "Permission bundle owned by music for search",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
+      },
+      {
+        "code": "music.music_tracks",
+        "name": "Tracks",
+        "description": "Permission bundle owned by music for tracks",
+        "kind": "feature",
+        "status": "active",
+        "since": "1.0.0",
+        "replacementGroup": null
       }
     ]
   }

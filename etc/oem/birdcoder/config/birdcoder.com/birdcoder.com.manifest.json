@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "378ccf4ec2de440067cccc61f85a0b7d0f6072d2f8f46d179689610acf2be93c",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.cloud.demo.json",
+      "format": "flutter",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "65a0af36a104d6c6c455b6b86903b43ed6e137367647b5aee542368a6e170b46",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.cloud.development.json",
+      "format": "flutter",
+      "profileId": "cloud.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "2c0c83f29e31db8e38531e50c7bc12714382ad1726f60d2a9034a2da3c1042f7",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.cloud.production.json",
+      "format": "flutter",
+      "profileId": "cloud.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "8cd61db83d2f9ad3b21c99252c4c7966cd3ef382ef2d55ab7d8ac3fdbc9e4ea6",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.cloud.staging.json",
+      "format": "flutter",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "333742fd7f5e68bad6586fb71ac174d76008bbc353b015ce1e3043a23fc68e1d",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.cloud.test.json",
+      "format": "flutter",
+      "profileId": "cloud.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "0a8791e6fa30313805f2c1ce66634242840f2aecca78939cea89f1f61a170388",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.standalone.demo.json",
+      "format": "flutter",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "eb677af4449b010ba50e3a2e2ade142e81f45d48bba1c6ddbfc3d0bef5479ec2",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.standalone.development.json",
+      "format": "flutter",
+      "profileId": "standalone.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "4e3a2b5ad05494e62b9a4f145cd3745b71beb57ac53cbcbec2cc4dd0aed2985e",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.standalone.production.json",
+      "format": "flutter",
+      "profileId": "standalone.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "6543f28dc673713c5e0d75e98c499ed19349a2d58557540bf4feaf450c5bd88f",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.standalone.staging.json",
+      "format": "flutter",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "fd49b05801d650618891af522d2c54ce0c451a12ab00735a5144890046493e2e",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-flutter-mobile.standalone.test.json",
+      "format": "flutter",
+      "profileId": "standalone.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "0aeca04fe84605ae9a1757f993eb7c2e55c4007a1aaf9f996ecd6a189c6d32e4",
+      "surfaceId": "sdkwork-music-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "5d0d4bed75f9056df8591d982dc7b93133a53278be80414518a717da54e0750e",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "de418157819a5bc3f8c15808fe9a32525301058b8a09f62b4849cfd8aff4a1f4",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "67301f72b92d3d97a7556e367e8b7d449429bd231791e3891339ce75d85287ec",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "c943d19934fc1b617dd3a8b1a2a023fabc13a8de0c22f33b290db11318756c8d",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "403ce60c73ac4b5c1bb4654e75e5692415bbd5eec83984037f286f706dbeff6b",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "a05c66e6f82da0fa81f5d49a667320766f684f740f62d33db64717cf9729289f",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "d616bfadd95737dfe915e0153992599987f81d0f83a4cd4baf41510d845761b3",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "8f362209e0d1e82971e08d1b00353b40001a2a95d602d4cb0c6a6da29e806575",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "a7cd6ee1bae33b6df30ea34ed3ef1e1eade901491c6179f68bf1ec8f78c9ad96",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-h5.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "0b32e55825ca76c7fe4439c1c241e5b3fa9bc063185a60fea312e02d211c3d48",
+      "surfaceId": "sdkwork-music-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "83959a4f836b0261737a2071a85eb843deec80bddbdb0800acc1c33a143e5f4b",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "a89b11ecadcd51fcf33ae6a3273fa73c75e5c232ca006a9b64d2bc9f6ed2b70f",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "43b41fa5d37a7430d8a66eed503c72f8ab632301475a60978664e918c908c401",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "1042ea8250254ff68ac0a87c8754b4f6a700c57bc75e4555242c51fd47543159",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "532245722473bf9f9ec58797a1e34328c4bad4bf802b5148804360213bb42790",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "96514724d5f4ef1c5687338ebef1ac1559bf01bd0345c614938107b64656f46e",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "6669a5a70dda4f7a282bde1dc45df0194574fdaddc9db7b3f3a327a0dca99a97",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "7fa504d5b8dfeb206bed7e793cb2cf905ab582c85e8f8b91b85bbc485fa1e843",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "fe90a04665d1df60e1cf887bb3007ce96e032a77e270c684ba97e066b26521dd",
+      "surfaceId": "sdkwork-music-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-music-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "9523d4794f56f6d1437ad645ffc0d8c0013c739203bf0c29049b19482579673d",
+      "surfaceId": "sdkwork-music-pc"
+    }
+  ]
+}

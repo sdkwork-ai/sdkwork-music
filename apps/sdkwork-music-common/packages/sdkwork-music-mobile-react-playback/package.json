@@ -28,6 +28,6 @@
   "devDependencies": {
     "@types/node": "catalog:",
     "@types/react": "catalog:",
-    "react": "catalog:"
+    "react": "^19.3.1"
   }
 }
