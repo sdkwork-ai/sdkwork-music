@@ -686,3 +686,68 @@ CREATE INDEX IF NOT EXISTS idx_music_release_channel_release_status ON music_rel
 CREATE INDEX IF NOT EXISTS idx_music_rights_territory_policy_region ON music_rights_territory (tenant_id, rights_policy_id, region_code);
 CREATE INDEX IF NOT EXISTS idx_music_play_event_track ON music_play_event (tenant_id, track_id, occurred_at DESC);
 CREATE INDEX IF NOT EXISTS idx_music_editorial_audit_resource ON music_editorial_audit (tenant_id, resource_type, resource_id, created_at DESC);
+
+-- Reference/FK and tenant-scope supporting indexes (DATABASE_SPEC.md section 10.1,
+-- DB180; baseline parity with 0001_music_reference_indexes).
+CREATE INDEX IF NOT EXISTS idx_music_album_artist_id
+    ON music_album (artist_id);
+CREATE INDEX IF NOT EXISTS idx_music_track_artist_id
+    ON music_track (artist_id);
+CREATE INDEX IF NOT EXISTS idx_music_track_album_id
+    ON music_track (album_id);
+CREATE INDEX IF NOT EXISTS idx_music_track_audio_asset_id
+    ON music_track (audio_asset_id);
+CREATE INDEX IF NOT EXISTS idx_music_lyric_track_id
+    ON music_lyric (track_id);
+CREATE INDEX IF NOT EXISTS idx_music_lyric_line_tenant_scope
+    ON music_lyric_line (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_music_playlist_track_track_id
+    ON music_playlist_track (track_id);
+CREATE INDEX IF NOT EXISTS idx_music_playlist_follow_playlist_id
+    ON music_playlist_follow (playlist_id);
+CREATE INDEX IF NOT EXISTS idx_music_playlist_collaborator_playlist_id
+    ON music_playlist_collaborator (playlist_id);
+CREATE INDEX IF NOT EXISTS idx_music_comment_parent_comment_id
+    ON music_comment (parent_comment_id);
+CREATE INDEX IF NOT EXISTS idx_music_chart_entry_track_id
+    ON music_chart_entry (track_id);
+CREATE INDEX IF NOT EXISTS idx_music_chart_entry_tenant_scope
+    ON music_chart_entry (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_music_recommendation_item_tenant_scope
+    ON music_recommendation_item (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_music_listening_history_track_id
+    ON music_listening_history (track_id);
+CREATE INDEX IF NOT EXISTS idx_music_download_entitlement_track_id
+    ON music_download_entitlement (track_id);
+CREATE INDEX IF NOT EXISTS idx_music_download_entitlement_audio_asset_id
+    ON music_download_entitlement (audio_asset_id);
+CREATE INDEX IF NOT EXISTS idx_music_playback_session_current_track_id
+    ON music_playback_session (current_track_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_provider_model_provider_id
+    ON music_ai_generation_provider_model (provider_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_task_project_id
+    ON music_ai_generation_task (project_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_task_rights_policy_id
+    ON music_ai_generation_task (rights_policy_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_provider_attempt_task_id
+    ON music_ai_generation_provider_attempt (task_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_provider_attempt_provider_id
+    ON music_ai_generation_provider_attempt (provider_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_provider_event_task_id
+    ON music_ai_generation_provider_event (task_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_provider_event_attempt_id
+    ON music_ai_generation_provider_event (attempt_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_variant_audio_asset_id
+    ON music_ai_generation_variant (audio_asset_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_variant_tenant_scope
+    ON music_ai_generation_variant (tenant_id, id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_credit_ledger_task_id
+    ON music_ai_generation_credit_ledger (task_id);
+CREATE INDEX IF NOT EXISTS idx_music_ai_generation_notification_task_id
+    ON music_ai_generation_notification (task_id);
+CREATE INDEX IF NOT EXISTS idx_music_release_track_id
+    ON music_release (track_id);
+CREATE INDEX IF NOT EXISTS idx_music_release_rights_policy_id
+    ON music_release (rights_policy_id);
+CREATE INDEX IF NOT EXISTS idx_music_play_event_track_id
+    ON music_play_event (track_id);
