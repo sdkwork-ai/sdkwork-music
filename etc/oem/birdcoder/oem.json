@@ -79,16 +79,16 @@
   },
   "surfaces": {
     "sdkwork-music-pc": {
-      "deployApplicationId": "390900936320487424",
-      "deployApplicationUuid": "1ea35194-922f-4979-90f2-c8a1632f7d04"
+      "deployApplicationId": "395863773027504128",
+      "deployApplicationUuid": "401f2306-e0be-4af4-a8bd-41182de02045"
     },
     "sdkwork-music-flutter-mobile": {
-      "deployApplicationId": "390902042090016768",
-      "deployApplicationUuid": "68139b6c-42e7-4b25-a088-b857ad1805b6"
+      "deployApplicationId": "395863770317983744",
+      "deployApplicationUuid": "f7136a18-0468-426c-b776-5abff5363fd5"
     },
     "sdkwork-music-h5": {
-      "deployApplicationId": "390900934995087363",
-      "deployApplicationUuid": "1f575d18-029f-4084-8523-8e37498aab99"
+      "deployApplicationId": "395863770871631872",
+      "deployApplicationUuid": "22d8136a-3a86-4021-b639-b1a9dec4f62b"
     }
   },
   "tokens": {

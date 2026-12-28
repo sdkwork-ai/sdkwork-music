@@ -4,7 +4,7 @@
   "oem": {
     "key": "birdcoder",
     "domain": "birdcoder.com",
-    "bindingSha256": "378ccf4ec2de440067cccc61f85a0b7d0f6072d2f8f46d179689610acf2be93c",
+    "bindingSha256": "77a52a2c91ee78c748b8d9fae7a540d7e991a52745934d70e033c65f948236ed",
     "bindingPath": "etc/oem/birdcoder/oem.json"
   },
   "files": [
@@ -13,7 +13,7 @@
       "format": "flutter",
       "profileId": "cloud.demo",
       "runtimeTarget": "flutter-android",
-      "sha256": "65a0af36a104d6c6c455b6b86903b43ed6e137367647b5aee542368a6e170b46",
+      "sha256": "b5a4220076ba19d357fb771cf7de48351d99d1daa2e5ae1738b1bd0483d71b68",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -21,7 +21,7 @@
       "format": "flutter",
       "profileId": "cloud.development",
       "runtimeTarget": "flutter-android",
-      "sha256": "2c0c83f29e31db8e38531e50c7bc12714382ad1726f60d2a9034a2da3c1042f7",
+      "sha256": "d73321eb3b72839a29c70546e8d26002af83497d73e16b1b5ba90f8c7fd7e18a",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -29,7 +29,7 @@
       "format": "flutter",
       "profileId": "cloud.production",
       "runtimeTarget": "flutter-android",
-      "sha256": "8cd61db83d2f9ad3b21c99252c4c7966cd3ef382ef2d55ab7d8ac3fdbc9e4ea6",
+      "sha256": "7651fc6f2ecd376e42e0fd992383a493a73a3dc4aa2b2c54b8307b1e8749b0ad",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -37,7 +37,7 @@
       "format": "flutter",
       "profileId": "cloud.staging",
       "runtimeTarget": "flutter-android",
-      "sha256": "333742fd7f5e68bad6586fb71ac174d76008bbc353b015ce1e3043a23fc68e1d",
+      "sha256": "3aeb809d16d0aa236c56f84fbc20d582545e47adf4ae82a434f7a8a0f7c05bed",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -45,7 +45,7 @@
       "format": "flutter",
       "profileId": "cloud.test",
       "runtimeTarget": "flutter-android",
-      "sha256": "0a8791e6fa30313805f2c1ce66634242840f2aecca78939cea89f1f61a170388",
+      "sha256": "798878030681c1edaea32596f924a4a79bf0685c25db51fbfba43f4a0d24d6e4",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -53,7 +53,7 @@
       "format": "flutter",
       "profileId": "standalone.demo",
       "runtimeTarget": "flutter-android",
-      "sha256": "eb677af4449b010ba50e3a2e2ade142e81f45d48bba1c6ddbfc3d0bef5479ec2",
+      "sha256": "ef3765abaab08b5ad568c0ce36f766a2ed8a5fd8206aa441e95be5a6a207a335",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -61,7 +61,7 @@
       "format": "flutter",
       "profileId": "standalone.development",
       "runtimeTarget": "flutter-android",
-      "sha256": "4e3a2b5ad05494e62b9a4f145cd3745b71beb57ac53cbcbec2cc4dd0aed2985e",
+      "sha256": "97283393f114256332b3b4a1b0adba11507bc52b3906ecb6f81406c9903cb1d9",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -69,7 +69,7 @@
       "format": "flutter",
       "profileId": "standalone.production",
       "runtimeTarget": "flutter-android",
-      "sha256": "6543f28dc673713c5e0d75e98c499ed19349a2d58557540bf4feaf450c5bd88f",
+      "sha256": "ee9a9fb89c22d8563a557829324503c66a5afadcfe921f48f0ccc1318e5fd5ab",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -77,7 +77,7 @@
       "format": "flutter",
       "profileId": "standalone.staging",
       "runtimeTarget": "flutter-android",
-      "sha256": "fd49b05801d650618891af522d2c54ce0c451a12ab00735a5144890046493e2e",
+      "sha256": "e5c453e03e7b3603e97785fe85f577b1e64fb6d9dfdff314a7549e6806798c7e",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -85,7 +85,7 @@
       "format": "flutter",
       "profileId": "standalone.test",
       "runtimeTarget": "flutter-android",
-      "sha256": "0aeca04fe84605ae9a1757f993eb7c2e55c4007a1aaf9f996ecd6a189c6d32e4",
+      "sha256": "598b18a7227453c2f0385bf87342c7b46eb7b850e2bced8a71ed25d040d49ce7",
       "surfaceId": "sdkwork-music-flutter-mobile"
     },
     {
@@ -93,7 +93,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "5d0d4bed75f9056df8591d982dc7b93133a53278be80414518a717da54e0750e",
+      "sha256": "8d3ebd7591a1aa6b452a6d8838d5b4893573fec890f5c1b332fbe46d0a5bdecc",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -101,7 +101,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "de418157819a5bc3f8c15808fe9a32525301058b8a09f62b4849cfd8aff4a1f4",
+      "sha256": "a4c71a1af05526878f9cc09988bfbb4ba459693ddb3e62300cf0ec41e11d346a",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -109,7 +109,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "67301f72b92d3d97a7556e367e8b7d449429bd231791e3891339ce75d85287ec",
+      "sha256": "81faf433def7940b206c6255df33c41884f8bb387165a08c8dda7b9a75a2e93b",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -117,7 +117,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "c943d19934fc1b617dd3a8b1a2a023fabc13a8de0c22f33b290db11318756c8d",
+      "sha256": "6e1110c73bf22b4e29e6d504d97889a059070521f19620e5df6b95b214db0106",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -125,7 +125,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "403ce60c73ac4b5c1bb4654e75e5692415bbd5eec83984037f286f706dbeff6b",
+      "sha256": "44abc60a99935bd4c3ad3d595ee8c99b28c1e72e456aa850183af102e3ec3c71",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -133,7 +133,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "a05c66e6f82da0fa81f5d49a667320766f684f740f62d33db64717cf9729289f",
+      "sha256": "abbe321f14724dcbaae119f41b3a5827394e55d7963d4ae87d2ea56c04bcdf73",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -141,7 +141,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "d616bfadd95737dfe915e0153992599987f81d0f83a4cd4baf41510d845761b3",
+      "sha256": "9a2dd0297aaee81269a518696419da236ceee0695239dfde82d29910127ee3f8",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -149,7 +149,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "8f362209e0d1e82971e08d1b00353b40001a2a95d602d4cb0c6a6da29e806575",
+      "sha256": "ba6953046a6722bea974b5869688c3f96b62c89854d930cca175b88611cd0bf5",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -157,7 +157,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "a7cd6ee1bae33b6df30ea34ed3ef1e1eade901491c6179f68bf1ec8f78c9ad96",
+      "sha256": "6d3790ef2f21125f951984ee5cbe0109ec8803921cfe5db9f5d174da63750cc3",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -165,7 +165,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "0b32e55825ca76c7fe4439c1c241e5b3fa9bc063185a60fea312e02d211c3d48",
+      "sha256": "dc745c1492a053703cda3a5f49d87847d164a87680b7df7b86e4c795d82ba93c",
       "surfaceId": "sdkwork-music-h5"
     },
     {
@@ -173,7 +173,7 @@
       "format": "vite",
       "profileId": "cloud.demo",
       "runtimeTarget": "browser",
-      "sha256": "83959a4f836b0261737a2071a85eb843deec80bddbdb0800acc1c33a143e5f4b",
+      "sha256": "18bc0574be1baf69c5c60e263a88044e55fedc4df27d3f8cc46233a27978614b",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -181,7 +181,7 @@
       "format": "vite",
       "profileId": "cloud.development",
       "runtimeTarget": "browser",
-      "sha256": "a89b11ecadcd51fcf33ae6a3273fa73c75e5c232ca006a9b64d2bc9f6ed2b70f",
+      "sha256": "a6a196f1a0f57264e35d3173696b59215897954770882ceb7c74234f924df4ab",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -189,7 +189,7 @@
       "format": "vite",
       "profileId": "cloud.production",
       "runtimeTarget": "browser",
-      "sha256": "43b41fa5d37a7430d8a66eed503c72f8ab632301475a60978664e918c908c401",
+      "sha256": "9ab8885ece59d9be0ef6ecfc4432b96486b47f44c3743c10beaefbd4d6a26630",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -197,7 +197,7 @@
       "format": "vite",
       "profileId": "cloud.staging",
       "runtimeTarget": "browser",
-      "sha256": "1042ea8250254ff68ac0a87c8754b4f6a700c57bc75e4555242c51fd47543159",
+      "sha256": "024a13c5128256d74e250857875195897b35e4c1db1e481953ac25b429124fe1",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -205,7 +205,7 @@
       "format": "vite",
       "profileId": "cloud.test",
       "runtimeTarget": "browser",
-      "sha256": "532245722473bf9f9ec58797a1e34328c4bad4bf802b5148804360213bb42790",
+      "sha256": "45576ac034a5b2bbbe37acde0ef97094d69d73fa44cd009dc65d3094f4fbbffb",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -213,7 +213,7 @@
       "format": "vite",
       "profileId": "standalone.demo",
       "runtimeTarget": "browser",
-      "sha256": "96514724d5f4ef1c5687338ebef1ac1559bf01bd0345c614938107b64656f46e",
+      "sha256": "66c5b907cf483e3c9f72c79345c82a0335c04e551080f8ce3881b0e1dcb9e8c4",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -221,7 +221,7 @@
       "format": "vite",
       "profileId": "standalone.development",
       "runtimeTarget": "browser",
-      "sha256": "6669a5a70dda4f7a282bde1dc45df0194574fdaddc9db7b3f3a327a0dca99a97",
+      "sha256": "a7431e438f6ead54807f18293ae8b68e1fb3961b6bc6398352f4e2ecfa35bd6b",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -229,7 +229,7 @@
       "format": "vite",
       "profileId": "standalone.production",
       "runtimeTarget": "browser",
-      "sha256": "7fa504d5b8dfeb206bed7e793cb2cf905ab582c85e8f8b91b85bbc485fa1e843",
+      "sha256": "e5bb0f2b9ab68b3de2982bfb29ef598996c188149817a3e4ddadd8ffe216d6e3",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -237,7 +237,7 @@
       "format": "vite",
       "profileId": "standalone.staging",
       "runtimeTarget": "browser",
-      "sha256": "fe90a04665d1df60e1cf887bb3007ce96e032a77e270c684ba97e066b26521dd",
+      "sha256": "3786f8cfd1b88abea1c36452755b84c54d50e5b05eb9c18cc861bd5b1587a55f",
       "surfaceId": "sdkwork-music-pc"
     },
     {
@@ -245,7 +245,7 @@
       "format": "vite",
       "profileId": "standalone.test",
       "runtimeTarget": "browser",
-      "sha256": "9523d4794f56f6d1437ad645ffc0d8c0013c739203bf0c29049b19482579673d",
+      "sha256": "4530fd9cc15b0e835278a8e524eeea10daab5407a40e29b25ba0c6cedfda61a5",
       "surfaceId": "sdkwork-music-pc"
     }
   ]

@@ -6,7 +6,7 @@
     "name": "SDKWork Music Flutter Mobile",
     "displayName": "SDKWork Music Flutter Mobile",
     "officialWebsiteUrl": "https://sdkwork.com/apps/sdkwork-music-flutter-mobile",
-    "appType": "APP_IOS"
+    "appType": "APP_FLUTTER"
   },
   "backend": {
     "appId": "sdkwork-music",
