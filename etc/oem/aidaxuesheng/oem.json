@@ -75,16 +75,20 @@
   },
   "surfaces": {
     "sdkwork-music-pc": {
-      "deployApplicationId": "390908872597966848",
-      "deployApplicationUuid": "edc7b1ec-c231-4c6a-bac8-739cc5dc4af0"
+      "deployApplicationId": "396133499641270272",
+      "deployApplicationUuid": "2a4b2ff7-3a0e-44ee-93e8-573341c8eabe"
     },
     "sdkwork-music-flutter-mobile": {
-      "deployApplicationId": "390908870966382592",
-      "deployApplicationUuid": "c4db3f7d-8206-4a40-aebb-9e02d33a0141"
+      "deployApplicationId": "396133495094644736",
+      "deployApplicationUuid": "256dd6c9-425a-4740-a260-a82fa1a418fe"
     },
     "sdkwork-music-h5": {
-      "deployApplicationId": "390908872610549760",
-      "deployApplicationUuid": "7e27b8e1-ea03-4d9c-a092-8d19c1cfddfc"
+      "deployApplicationId": "396133497384734720",
+      "deployApplicationUuid": "dc95cf45-139b-4af4-ba91-16b4378bb390"
+    },
+    "sdkwork-music-mini-program": {
+      "deployApplicationId": "396133498093572098",
+      "deployApplicationUuid": "be3fa906-2bfc-4e03-9a2d-6ebad9ab7d3a"
     }
   },
   "tokens": {
@@ -94,7 +98,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390908870941216768",
-    "deployApplicationUuid": "5231b081-ed52-4351-8520-b446799051f5"
+    "deployApplicationId": "396133495212085248",
+    "deployApplicationUuid": "73c7f7a2-ebb2-49f1-acf1-f7d2a2c91390"
   }
 }

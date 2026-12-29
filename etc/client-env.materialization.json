@@ -106,6 +106,37 @@
           "iam:self"
         ]
       }
+    },
+    {
+      "id": "sdkwork-music-mini-program",
+      "root": "apps/sdkwork-music-mini-program",
+      "format": "mini-program",
+      "runtimeTarget": "mini-program",
+      "bindings": {
+        "SDKWORK_API_BASE_URL": {
+          "sources": [
+            "SDKWORK_MUSIC_APPLICATION_PUBLIC_HTTP_URL"
+          ],
+          "required": false
+        },
+        "SDKWORK_APP_API_BASE_URL": {
+          "sources": [
+            "SDKWORK_MUSIC_APPLICATION_PUBLIC_HTTP_URL"
+          ],
+          "required": false
+        }
+      },
+      "constants": {
+        "SDKWORK_APP_ID": "sdkwork-music"
+      },
+      "accessToken": {
+        "appIdEnv": "SDKWORK_DEPLOY_APPLICATION_ID",
+        "tenantId": "100001",
+        "organizationId": "0",
+        "permissionScope": [
+          "iam:self"
+        ]
+      }
     }
   ]
 }

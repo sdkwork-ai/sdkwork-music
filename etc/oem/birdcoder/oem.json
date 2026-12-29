@@ -89,6 +89,10 @@
     "sdkwork-music-h5": {
       "deployApplicationId": "395863770871631872",
       "deployApplicationUuid": "22d8136a-3a86-4021-b639-b1a9dec4f62b"
+    },
+    "sdkwork-music-mini-program": {
+      "deployApplicationId": "395863772729708544",
+      "deployApplicationUuid": "45cde4a9-dfab-4d6f-a7c4-4fff548aab48"
     }
   },
   "tokens": {
