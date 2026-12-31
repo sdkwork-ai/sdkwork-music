@@ -1,0 +1,711 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:9633f0780e31e8eb8843e680f160660e5f414e5b2061c7642bd2d5e8b401f249",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-music-backend-sdk",
+  "sdkName": "sdkwork-music-backend-sdk",
+  "title": "SDKWork Music Backend SDK",
+  "sdkOwner": "sdkwork-music",
+  "apiAuthority": "sdkwork-music-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/music-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/music-backend-sdk",
+      "transportPackageName": "sdkwork-music-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-music-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-music-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-music-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/music-backend-sdk",
+      "status": "materialized",
+      "version": null
+    }
+  ],
+  "resources": [
+    {
+      "name": "music.albums",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "albums.create",
+          "callPath": "music.albums.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/albums",
+          "auth": "dual-token",
+          "summary": "Music albums.create"
+        }
+      ]
+    },
+    {
+      "name": "music.albums.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "albums.management.list",
+          "callPath": "music.albums.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/albums",
+          "auth": "dual-token",
+          "summary": "Music albums.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.artists",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "artists.create",
+          "callPath": "music.artists.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/artists",
+          "auth": "dual-token",
+          "summary": "Music artists.create"
+        }
+      ]
+    },
+    {
+      "name": "music.artists.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "artists.management.list",
+          "callPath": "music.artists.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/artists",
+          "auth": "dual-token",
+          "summary": "Music artists.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.audio.assets",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "audio.assets.create",
+          "callPath": "music.audio.assets.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/audio/assets",
+          "auth": "dual-token",
+          "summary": "Music audio.assets.create"
+        }
+      ]
+    },
+    {
+      "name": "music.audio.assets.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "audio.assets.management.list",
+          "callPath": "music.audio.assets.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/audio/assets",
+          "auth": "dual-token",
+          "summary": "Music audio.assets.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.charts",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "charts.create",
+          "callPath": "music.charts.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/charts",
+          "auth": "dual-token",
+          "summary": "Music charts.create"
+        },
+        {
+          "operationId": "charts.update",
+          "callPath": "music.charts.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/music/charts/{chartId}",
+          "auth": "dual-token",
+          "summary": "Music charts.update"
+        }
+      ]
+    },
+    {
+      "name": "music.charts.entries",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "charts.entries.create",
+          "callPath": "music.charts.entries.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/charts/{chartId}/entries",
+          "auth": "dual-token",
+          "summary": "Music charts.entries.create"
+        }
+      ]
+    },
+    {
+      "name": "music.charts.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "charts.management.list",
+          "callPath": "music.charts.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/charts",
+          "auth": "dual-token",
+          "summary": "Music charts.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.contentReports",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "contentReports.resolve",
+          "callPath": "music.contentReports.resolve",
+          "action": "resolve",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/content_reports/{reportId}/resolve",
+          "auth": "dual-token",
+          "summary": "Music contentReports.resolve"
+        }
+      ]
+    },
+    {
+      "name": "music.contentReports.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "contentReports.management.list",
+          "callPath": "music.contentReports.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/content_reports",
+          "auth": "dual-token",
+          "summary": "Music contentReports.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.sync",
+          "callPath": "music.generations.sync",
+          "action": "sync",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/generations/{generationId}/sync",
+          "auth": "dual-token",
+          "summary": "Music generations.sync"
+        },
+        {
+          "operationId": "generations.moderate",
+          "callPath": "music.generations.moderate",
+          "action": "moderate",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/generations/{generationId}/moderate",
+          "auth": "dual-token",
+          "summary": "Music generations.moderate"
+        },
+        {
+          "operationId": "generations.publish",
+          "callPath": "music.generations.publish",
+          "action": "publish",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/generations/{generationId}/publish",
+          "auth": "dual-token",
+          "summary": "Music generations.publish"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.attempts",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.attempts.list",
+          "callPath": "music.generations.attempts.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/generations/{generationId}/attempts",
+          "auth": "dual-token",
+          "summary": "Music generations.attempts.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.creditLedger",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.creditLedger.list",
+          "callPath": "music.generations.creditLedger.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/generations/credit_ledger",
+          "auth": "dual-token",
+          "summary": "Music generations.creditLedger.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.events.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.events.management.list",
+          "callPath": "music.generations.events.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/generations/events",
+          "auth": "dual-token",
+          "summary": "Music generations.events.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.management.list",
+          "callPath": "music.generations.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/generations",
+          "auth": "dual-token",
+          "summary": "Music generations.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.promptTemplates",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.promptTemplates.create",
+          "callPath": "music.generations.promptTemplates.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/generations/prompt_templates",
+          "auth": "dual-token",
+          "summary": "Music generations.promptTemplates.create"
+        },
+        {
+          "operationId": "generations.promptTemplates.update",
+          "callPath": "music.generations.promptTemplates.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/music/generations/prompt_templates/{templateId}",
+          "auth": "dual-token",
+          "summary": "Music generations.promptTemplates.update"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.promptTemplates.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.promptTemplates.management.list",
+          "callPath": "music.generations.promptTemplates.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/generations/prompt_templates",
+          "auth": "dual-token",
+          "summary": "Music generations.promptTemplates.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.providerModels",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.providerModels.create",
+          "callPath": "music.generations.providerModels.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/generations/provider_models",
+          "auth": "dual-token",
+          "summary": "Music generations.providerModels.create"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.providerModels.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.providerModels.management.list",
+          "callPath": "music.generations.providerModels.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/generations/provider_models",
+          "auth": "dual-token",
+          "summary": "Music generations.providerModels.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.providers",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.providers.create",
+          "callPath": "music.generations.providers.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/generations/providers",
+          "auth": "dual-token",
+          "summary": "Music generations.providers.create"
+        },
+        {
+          "operationId": "generations.providers.update",
+          "callPath": "music.generations.providers.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/music/generations/providers/{providerId}",
+          "auth": "dual-token",
+          "summary": "Music generations.providers.update"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.providers.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.providers.management.list",
+          "callPath": "music.generations.providers.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/generations/providers",
+          "auth": "dual-token",
+          "summary": "Music generations.providers.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.stylePresets",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.stylePresets.create",
+          "callPath": "music.generations.stylePresets.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/generations/style_presets",
+          "auth": "dual-token",
+          "summary": "Music generations.stylePresets.create"
+        },
+        {
+          "operationId": "generations.stylePresets.update",
+          "callPath": "music.generations.stylePresets.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/backend/v3/api/music/generations/style_presets/{presetId}",
+          "auth": "dual-token",
+          "summary": "Music generations.stylePresets.update"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.stylePresets.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.stylePresets.management.list",
+          "callPath": "music.generations.stylePresets.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/generations/style_presets",
+          "auth": "dual-token",
+          "summary": "Music generations.stylePresets.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.generations.webhooks",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "generations.webhooks.create",
+          "callPath": "music.generations.webhooks.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/generations/webhooks/{providerCode}/events",
+          "auth": "dual-token",
+          "summary": "Music generations.webhooks.receive"
+        }
+      ]
+    },
+    {
+      "name": "music.moderation.signals",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "moderation.signals.list",
+          "callPath": "music.moderation.signals.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/moderation/signals",
+          "auth": "dual-token",
+          "summary": "Music moderation.signals.list"
+        }
+      ]
+    },
+    {
+      "name": "music.playlists.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "playlists.management.list",
+          "callPath": "music.playlists.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/playlists",
+          "auth": "dual-token",
+          "summary": "Music playlists.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.recommendation.feedback.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "recommendation.feedback.management.list",
+          "callPath": "music.recommendation.feedback.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/recommendation/feedback",
+          "auth": "dual-token",
+          "summary": "Music recommendation.feedback.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.recommendation.shelves",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "recommendation.shelves.create",
+          "callPath": "music.recommendation.shelves.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/recommendation/shelves",
+          "auth": "dual-token",
+          "summary": "Music recommendation.shelves.create"
+        }
+      ]
+    },
+    {
+      "name": "music.recommendation.shelves.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "recommendation.shelves.management.list",
+          "callPath": "music.recommendation.shelves.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/recommendation/shelves",
+          "auth": "dual-token",
+          "summary": "Music recommendation.shelves.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.releases",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "releases.list",
+          "callPath": "music.releases.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/releases",
+          "auth": "dual-token",
+          "summary": "Music releases.list"
+        }
+      ]
+    },
+    {
+      "name": "music.releases.channels",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "releases.channels.create",
+          "callPath": "music.releases.channels.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/releases/{releaseId}/channels",
+          "auth": "dual-token",
+          "summary": "Music releases.channels.create"
+        }
+      ]
+    },
+    {
+      "name": "music.rights.policies",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "rights.policies.create",
+          "callPath": "music.rights.policies.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/rights/policies",
+          "auth": "dual-token",
+          "summary": "Music rights.policies.create"
+        }
+      ]
+    },
+    {
+      "name": "music.rights.policies.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "rights.policies.management.list",
+          "callPath": "music.rights.policies.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/rights/policies",
+          "auth": "dual-token",
+          "summary": "Music rights.policies.management.list"
+        }
+      ]
+    },
+    {
+      "name": "music.rights.policies.territories",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "rights.policies.territories.create",
+          "callPath": "music.rights.policies.territories.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/rights/policies/{policyId}/territories",
+          "auth": "dual-token",
+          "summary": "Music rights.policies.territories.create"
+        }
+      ]
+    },
+    {
+      "name": "music.tracks",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "tracks.create",
+          "callPath": "music.tracks.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/tracks",
+          "auth": "dual-token",
+          "summary": "Music tracks.create"
+        },
+        {
+          "operationId": "tracks.publish",
+          "callPath": "music.tracks.publish",
+          "action": "publish",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/tracks/{trackId}/publish",
+          "auth": "dual-token",
+          "summary": "Music tracks.publish"
+        },
+        {
+          "operationId": "tracks.archive",
+          "callPath": "music.tracks.archive",
+          "action": "archive",
+          "httpMethod": "POST",
+          "path": "/backend/v3/api/music/tracks/{trackId}/archive",
+          "auth": "dual-token",
+          "summary": "Music tracks.archive"
+        }
+      ]
+    },
+    {
+      "name": "music.tracks.management",
+      "tag": "music",
+      "operations": [
+        {
+          "operationId": "tracks.management.list",
+          "callPath": "music.tracks.management.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/music/tracks",
+          "auth": "dual-token",
+          "summary": "Music tracks.management.list"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "workspace": "cloudrouter-open-sdk",
+      "role": "ai-music-generation-provider-capability",
+      "required": true,
+      "apiAuthority": "sdkwork-cloudrouter.ai",
+      "apiPrefix": "/v1",
+      "packageByLanguage": {
+        "typescript": "@sdkwork/cloudrouter-open-sdk",
+        "flutter": "cloudrouter_open_sdk",
+        "rust": "cloudrouter-open-sdk",
+        "java": "com.sdkwork.cloudrouter:cloudrouter-open-sdk",
+        "csharp": "Sdkwork.CloudRouter.Open.Sdk",
+        "swift": "CloudRouterOpenSdk",
+        "kotlin": "com.sdkwork.cloudrouter:cloudrouter-open-sdk",
+        "go": "github.com/sdkwork/cloudrouter-open-sdk",
+        "python": "sdkwork-cloudrouter-open-sdk"
+      }
+    }
+  ],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/music-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-music-backend-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": "node sdks/sdkwork-music-backend-sdk/bin/generate-sdk.mjs",
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "pnpm test"
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
